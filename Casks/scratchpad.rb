@@ -1,6 +1,6 @@
 cask "scratchpad" do
-  version "0.1.0"
-  sha256 "49864baf2b1d3af1f95c334cd58d1db31bd15ba23e6d338460ab163ff8ce057c"
+  version "0.1.1"
+  sha256 "cf6af50ccd11b4b99f84b4863055a956b8d8186f8994c4bed3dcbf06e08dc7a0"
 
   url "https://github.com/LArielOzjH/Scratchpad/releases/download/v#{version}/Scratchpad-#{version}-universal.dmg"
   name "Scratchpad"
@@ -19,6 +19,6 @@ cask "scratchpad" do
   caveats <<~EOS
     Scratchpad is an unsigned open-source build. If macOS Gatekeeper blocks first launch, run:
       xattr -cr /Applications/Scratchpad.app
-    (Or install directly with: brew install --cask --no-quarantine LArielOzjH/tap/scratchpad)
+    (Or install with: brew install --cask --no-quarantine LArielOzjH/tap/scratchpad)
   EOS
 end
