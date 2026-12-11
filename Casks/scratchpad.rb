@@ -1,6 +1,6 @@
 cask "scratchpad" do
   version "0.1.1"
-  sha256 "cf6af50ccd11b4b99f84b4863055a956b8d8186f8994c4bed3dcbf06e08dc7a0"
+  sha256 "8c563e3e19f5656441d495e7a5568accd3c04430c8ae8c0ba72a68c78bfdc1c0"
 
   url "https://github.com/LArielOzjH/Scratchpad/releases/download/v#{version}/Scratchpad-#{version}-universal.dmg"
   name "Scratchpad"
